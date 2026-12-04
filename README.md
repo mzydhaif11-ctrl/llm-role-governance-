@@ -1,4 +1,4 @@
-# Enforcing Role Boundaries & Institutional Accountability in LLM Interactions
+#Enforcing Role Boundaries & Institutional Accountability in LLM Interactions
 **Author:** MazyadAi (Mazyad Haif Al-Rashidi)  
 **Date:** December 3, 2026  
 **Domain:** AI Governance, Prompt Architecture & Human-in-the-Loop (HITL) Evaluation  
